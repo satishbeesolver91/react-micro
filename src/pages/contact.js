@@ -66,8 +66,8 @@ const Contact = () => {
               <div className="spacer-1"></div>
             </div>
 
-            <div class="socius-form-wrap">
-              <div data-input-classes="form-input" data-form-id="form-micro-contact" data-opt-in="false" class="baseform w-embed" data-enable-product-selector="false" data-sticky-first-last-name="false" data-hide-labels="true" data-sticky="false" data-product="Webflow Micro" data-enable-address="false" data-button-classes="button" data-form-name={`Contact Form - ${product}`} data-input-group-classes data-page-id data-submit-button-text="Send Message" data-spam-type="recaptchaV3" data-form-location data-thank-you-url data-enable-comments="true" data-site-id={site_id} data-disclaimer="false" data-v-app></div>
+            <div className="socius-form-wrap">
+              <div data-input-classes="form-input" data-form-id="form-micro-contact" data-opt-in="false" className="baseform w-embed" data-enable-product-selector="false" data-sticky-first-last-name="false" data-hide-labels="true" data-sticky="false" data-product="Webflow Micro" data-enable-address="false" data-button-classes="button" data-form-name={`Contact Form - ${product}`} data-input-group-classes data-page-id data-submit-button-text="Send Message" data-spam-type="recaptchaV3" data-form-location data-thank-you-url data-enable-comments="true" data-site-id={site_id} data-disclaimer="false" data-v-app></div>
 
 
             </div>

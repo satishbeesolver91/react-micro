@@ -1,8 +1,18 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
+import { HelmetProvider } from "react-helmet-async";
+import { expect, test } from "vitest";
+import App from "./App";
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test("renders static page links", () => {
+  render(
+    <HelmetProvider>
+      <MemoryRouter initialEntries={["/"]}>
+        <App />
+      </MemoryRouter>
+    </HelmetProvider>,
+  );
+
+  expect(screen.getByRole("link", { name: /roofing/i })).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /windows/i })).toBeInTheDocument();
 });

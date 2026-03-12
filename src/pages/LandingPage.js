@@ -114,7 +114,7 @@ const LandingPage = () => {
                       </a> */}
 
                       <Link
-                      to={`/${page}/get-quote`}
+                      to={`/${page}/get-a-quote`}
                         className="button is-accent w-button"
                       >
                       Get a Quote
