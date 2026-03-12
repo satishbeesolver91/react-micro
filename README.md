@@ -1,3 +1,9 @@
+- install Node.js
+- run below command when setup is ready:
+npm install helmet --legacy-peer-deps
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
