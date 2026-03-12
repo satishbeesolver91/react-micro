@@ -29,9 +29,13 @@ Builds the client bundle, runs the SSR render pass, and writes prerendered stati
 
 Serves the production build locally through Vite preview.
 
-### `npm test -- --run`
+### `npm test`
 
-Runs the Vitest test suite once.
+Runs the Vitest test suite once and exits.
+
+### `npm run test:watch`
+
+Runs Vitest in watch mode for local development.
 
 ## Static Output
 
@@ -61,4 +65,5 @@ Deploy the contents of `dist/client` to any static host.
 - The old Create React App HTML shell has been replaced by `index.html`.
 - Route data is resolved at build time instead of being fetched at runtime.
 - Public assets still ship from `public/` and are copied through Vite during build.
+- The legacy `public/assets/js/micro.js` lightbox code expects valid JSON inside each `.w-json` script block in the gallery markup.
 - Deploy the contents of `dist/client` only.
