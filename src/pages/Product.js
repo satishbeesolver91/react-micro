@@ -41,9 +41,9 @@ const data = content['product']
                     </p>
                     <div className="spacer-1"></div>
 
-                    <div class="socius-form-wrap">
+                    <div className="socius-form-wrap">
 
-                          <div data-input-classes="form-input" data-form-id="form-micro-quote" data-opt-in="false" class="baseform w-embed" data-enable-product-selector="false" data-sticky-first-last-name="false" data-hide-labels="true" data-sticky="false" data-product="Webflow Micro" data-enable-address="false" data-button-classes="button" data-form-name={`Hero Form - ${product}`} data-input-group-classes data-page-id data-submit-button-text="Get A Free Quote" data-spam-type="recaptchaV3" data-form-location data-thank-you-url data-enable-comments="false" data-site-id={site_id} data-disclaimer="false" data-v-app>
+                          <div data-input-classes="form-input" data-form-id="form-micro-quote" data-opt-in="false" className="baseform w-embed" data-enable-product-selector="false" data-sticky-first-last-name="false" data-hide-labels="true" data-sticky="false" data-product="Webflow Micro" data-enable-address="false" data-button-classes="button" data-form-name={`Hero Form - ${product}`} data-input-group-classes data-page-id data-submit-button-text="Get A Free Quote" data-spam-type="recaptchaV3" data-form-location data-thank-you-url data-enable-comments="false" data-site-id={site_id} data-disclaimer="false" data-v-app>
                           <div></div>
                           </div>
                     </div>	

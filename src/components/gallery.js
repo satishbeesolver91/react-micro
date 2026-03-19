@@ -3,6 +3,12 @@ import MicroContext from "../context/MicroContext";
 
 import {initLightboxSplide } from "./required";
 
+const buildLightboxConfig = (image, group = "gallery") =>
+  JSON.stringify({
+    items: image ? [{ url: image, type: "image" }] : [],
+    group,
+  });
+
 const Gallery = () => {
 
   const { content } = useContext(MicroContext  );
@@ -49,10 +55,13 @@ const Gallery = () => {
                     loading="lazy" 
                     alt="" 
                   className="gallery_image"/>
-                    <script type="application/json" className="w-json">
-                      "items": []
-                      "group": ""
-                    </script>
+                    <script
+                      type="application/json"
+                      className="w-json"
+                      dangerouslySetInnerHTML={{
+                        __html: buildLightboxConfig(data?.gallery_1),
+                      }}
+                    />
                 </a>
 
                 <a href="#" id="w-node-b892e9c3-263e-50df-e551-eb1e233c25a7-233c2597" className="gallery_thumbnail-wrapper w-inline-block w-lightbox">
@@ -72,10 +81,13 @@ const Gallery = () => {
                     loading="lazy" 
                     alt="" 
                   className="gallery_image"/>
-                    <script type="application/json" className="w-json">
-                      "items": [],
-                      "group": "group1"
-                    </script>
+                    <script
+                      type="application/json"
+                      className="w-json"
+                      dangerouslySetInnerHTML={{
+                        __html: buildLightboxConfig(data?.gallery_2),
+                      }}
+                    />
                 </a>
 
                 <a href="#" id="w-node-b892e9c3-263e-50df-e551-eb1e233c25aa-233c2597" className="gallery_thumbnail-wrapper w-inline-block w-lightbox">
@@ -95,10 +107,13 @@ const Gallery = () => {
                     loading="lazy" 
                     alt="" 
                   className="gallery_image"/>
-                    <script type="application/json" className="w-json">
-                      "items": [],
-                      "group": ""
-                    </script>
+                    <script
+                      type="application/json"
+                      className="w-json"
+                      dangerouslySetInnerHTML={{
+                        __html: buildLightboxConfig(data?.gallery_3),
+                      }}
+                    />
                 </a>
 
                 <a href="#" id="w-node-b892e9c3-263e-50df-e551-eb1e233c25ad-233c2597" className="gallery_thumbnail-wrapper w-inline-block w-lightbox">
@@ -116,10 +131,13 @@ const Gallery = () => {
                     loading="lazy" 
                     alt="" 
                   className="gallery_image"/>
-                    <script type="application/json" className="w-json">
-                      "items": [],
-                      "group": ""
-                    </script>
+                    <script
+                      type="application/json"
+                      className="w-json"
+                      dangerouslySetInnerHTML={{
+                        __html: buildLightboxConfig(data?.gallery_4),
+                      }}
+                    />
                 </a>
 
                 <a href="#" id="w-node-b892e9c3-263e-50df-e551-eb1e233c25b0-233c2597" className="gallery_thumbnail-wrapper w-inline-block w-lightbox">
@@ -137,10 +155,13 @@ const Gallery = () => {
                     loading="lazy" 
                     alt="" 
                   className="gallery_image"/>
-                    <script type="application/json" className="w-json">
-                    "items": [],
-                    "group": ""
-                    </script>
+                    <script
+                      type="application/json"
+                      className="w-json"
+                      dangerouslySetInnerHTML={{
+                        __html: buildLightboxConfig(data?.gallery_5),
+                      }}
+                    />
                 </a>
 
               </div>

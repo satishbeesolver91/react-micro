@@ -33,7 +33,7 @@ const LightBox = () => {
             <div className="button-wrapper_cta-hero">
 
               <Link
-                to={`/${page}/get-quote`}
+                to={`/${page}/get-a-quote`}
                   className="button is-accent w-button"
               >Get a Quote</Link>
               {/* <a href="product/get-a-quote.php" className="button is-accent w-button">Submit</a> */}
